@@ -1,1 +1,1 @@
-<img src=".github/imgs/pkgs-networkluki.png">
+<img src="/.github/imgs/pkgs-networkluki.png">
